@@ -1,0 +1,5 @@
+build/
+build-test/
+.vs/
+*.user
+VocalDenoise.vst3.zip
